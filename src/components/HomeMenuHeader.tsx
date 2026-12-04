@@ -1,7 +1,12 @@
 import { useEffect, useState } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 
-const SLIDES = ['/home/cd9eb77e29.jpg', '/home/6f842b5c14.png', '/home/ksbmb-2026-group.jpg'];
+// position: 슬라이드 이미지의 기준 위치(CSS background-position). 넓은 화면에서 위아래가 잘릴 때 보이게 할 부분을 조절함
+const SLIDES = [
+  { src: '/home/cd9eb77e29.jpg', position: 'center' },
+  { src: '/home/6f842b5c14.png', position: 'center' },
+  { src: '/home/ksbmb-2026-group.jpg', position: 'center 5%' },
+];
 const AUTO_PLAY_INTERVAL = 5000;
 
 export const HomeMenuHeader = () => {
@@ -19,11 +24,11 @@ export const HomeMenuHeader = () => {
 
   return (
     <div className="relative flex h-[280px] w-full items-center justify-center overflow-hidden xs:h-[420px] lg:h-[600px]">
-      {SLIDES.map((src, i) => (
+      {SLIDES.map(({ src, position }, i) => (
         <div
           key={src}
-          className="absolute inset-0 bg-cover bg-center transition-opacity duration-1000"
-          style={{ backgroundImage: `url(${src})`, opacity: i === index ? 1 : 0 }}
+          className="absolute inset-0 bg-cover transition-opacity duration-1000"
+          style={{ backgroundImage: `url(${src})`, backgroundPosition: position, opacity: i === index ? 1 : 0 }}
         />
       ))}
       <div className="absolute inset-0 bg-black/25" />
