@@ -54,24 +54,28 @@ export const members: Member[] = [
     nameKo: '김유중',
     nameEn: 'Yujoong Kim',
     position: 'M.S & Ph.D Course',
+    degree: 'B.S. Hanyang University, 2026',
     email: 'kyj050228@hanyang.ac.kr',
   },
   {
     nameKo: '박동우',
     nameEn: 'Dongwoo Park',
     position: 'M.S & Ph.D Course',
+    degree: 'B.S. Hanyang University, 2026',
     email: 'dongwooseoul@hanyang.ac.kr',
   },
   {
     nameKo: '황윤성',
     nameEn: 'Yoonsung Hwang',
     position: 'M.S & Ph.D Course',
+    degree: 'B.S. Hanyang University, 2026',
     email: 'dbstjd12345@hanyang.ac.kr',
   },
   {
     nameKo: '신해승',
     nameEn: 'Haeseung Shin',
     position: 'M.S & Ph.D Course',
+    degree: 'B.S. Hanyang University, 2026',
     email: 'haydenshin@hanyang.ac.kr',
   },
   {
@@ -101,6 +105,12 @@ export const members: Member[] = [
     nameEn: 'Soojin Kang',
     position: 'Graduated',
     email: 'kangsj417@gmail.com',
+  },
+  {
+    nameKo: '최정우',
+    nameEn: 'Jungwoo Choi',
+    position: 'Undergraduate',
+    email: 'choijw2001@hanyang.ac.kr',
   },
 ];
 
