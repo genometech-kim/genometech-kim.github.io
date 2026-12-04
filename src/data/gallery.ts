@@ -25,6 +25,18 @@ export interface GalleryPost {
 
 export const gallery: GalleryPost[] = [
   {
+    id: 12,
+    title: '2026.11 Samsung Annual Forum',
+    uploadDate: '2026.11.05',
+    imageCount: 5,
+  },
+  {
+    id: 11,
+    title: '2026.10 COSMAX 연구소 방문',
+    uploadDate: '2026.10.16',
+    imageCount: 2,
+  },
+  {
     id: 10,
     title: '2026.05 KSBMB International Conference',
     uploadDate: '2026.06.02',

@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 
-const SLIDES = ['/home/cd9eb77e29.jpg', '/home/6f842b5c14.png', '/home/66b1c3abb1.jpg'];
+const SLIDES = ['/home/cd9eb77e29.jpg', '/home/6f842b5c14.png', '/home/ksbmb-2026-group.jpg'];
 const AUTO_PLAY_INTERVAL = 5000;
 
 export const HomeMenuHeader = () => {
