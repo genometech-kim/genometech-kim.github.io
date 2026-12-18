@@ -108,5 +108,7 @@ export const members: Member[] = [
  */
 export const alumni: string[] = [
   'Yijun Kim (2024-2026; Researcher) M.S. Student, Harvard University.',
+  'Seoyeon Yoon (2026; Undergraduate Intern) B.S. Student, University of Illinois Urbana-Champaign.',
   'Soojin Kang (2024-2026; M.S.)',
+  'Yubin Son (2023-2024; Undergraduate Intern) Samsung Biologics.',
 ];
