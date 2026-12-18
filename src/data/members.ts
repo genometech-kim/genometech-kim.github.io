@@ -87,7 +87,7 @@ export const members: Member[] = [
   },
   {
     nameKo: '석사림',
-    nameEn: 'Seok Sarim',
+    nameEn: 'Sarim Seok',
     position: 'Undergraduate',
     email: 'rsbio3@hanyang.ac.kr',
   },
