@@ -30,6 +30,7 @@ export const members: Member[] = [
     nameKo: '박성호',
     nameEn: 'Seong-Ho Park',
     position: 'Post-Doc',
+    degree: 'Ph.D. Hanyang University, 2025',
     email: 'spark94@hanyang.ac.kr',
   },
   {
