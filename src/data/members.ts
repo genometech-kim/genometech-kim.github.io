@@ -23,6 +23,7 @@ export const members: Member[] = [
   {
     nameEn: 'Clementine Charton',
     position: 'Post-Doc',
+    degree: 'Ph.D. l’Institut Agro, 2017',
     email: 'ccharton@hanyang.ac.kr',
   },
   {
@@ -35,6 +36,7 @@ export const members: Member[] = [
     nameKo: '노승재',
     nameEn: 'Seung-Jae Roh',
     position: 'Researcher',
+    degree: 'M.S. Hanyang University, 2026',
     email: 'sjroh1@naver.com',
   },
   {
