@@ -8,7 +8,7 @@ import type { YearContentItem } from '@/components/YearContentList';
 export const career: YearContentItem[] = [
   {
     year: '2023.03 - Present',
-    description: 'Assistant professor, Dept. of Life Science',
+    description: 'Assistant / Associate Professor, Dept. of Life Science',
     institution: 'Hanyang University, Seoul, Korea',
   },
   {
